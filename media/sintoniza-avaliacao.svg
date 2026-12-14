@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="Sintoniza — Resultado da avaliação quinzenal PHQ-9 e GAD-7">
+  <defs>
+    <linearGradient id="bgEval" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf8f3" />
+      <stop offset="100%" stop-color="#f0ece1" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#bgEval)" />
+
+  <!-- Top Bar -->
+  <rect width="1280" height="72" fill="#ffffff" />
+  <line x1="0" y1="72" x2="1280" y2="72" stroke="#e4e0d5" stroke-width="1" />
+  <circle cx="56" cy="36" r="14" fill="#184e42" />
+  <text x="82" y="42" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#142923">Sintoniza</text>
+  <g font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#4f6059">
+    <text x="270" y="41">Check-in de hoje</text>
+    <text x="425" y="41" fill="#184e42">Avaliação quinzenal</text>
+    <rect x="425" y="68" width="132" height="3" rx="1.5" fill="#184e42" />
+    <text x="600" y="41">Histórico</text>
+  </g>
+  <rect x="978" y="17" width="246" height="38" rx="19" fill="#b8422b" />
+  <text x="1020" y="41" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Preciso de ajuda agora</text>
+
+  <!-- Header -->
+  <text x="64" y="132" font-family="Consolas, monospace" font-size="12" letter-spacing="1.8" fill="#b85d19">AVALIAÇÃO QUINZENAL · R08 &amp; R09</text>
+  <text x="64" y="174" font-family="Georgia, serif" font-size="34" font-weight="700" fill="#142923">Resultado consolidado · PHQ-9 e GAD-7</text>
+
+  <!-- Score Cards Row -->
+  <!-- PHQ-9 -->
+  <rect x="64" y="206" width="560" height="236" rx="16" fill="#ffffff" stroke="#e2ddd1" />
+  <text x="98" y="246" font-family="Consolas, monospace" font-size="12.5" letter-spacing="1.4" fill="#4f6059">INSTRUMENTO PHQ-9 (9 ITENS)</text>
+  <text x="98" y="316" font-family="Georgia, serif" font-size="64" font-weight="700" fill="#142923">08</text>
+  <text x="184" y="312" font-family="Segoe UI, sans-serif" font-size="22" fill="#708078">/ 27 pts</text>
+  <rect x="420" y="276" width="166" height="34" rx="17" fill="#fdf2e4" stroke="#e5b884" />
+  <text x="503" y="298" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#9c4f13">Faixa: Leve</text>
+
+  <!-- Bar scale -->
+  <rect x="98" y="352" width="488" height="12" rx="6" fill="#ece8dd" />
+  <rect x="98" y="352" width="150" height="12" rx="6" fill="#c7772a" />
+  <g font-family="Consolas, monospace" font-size="11" fill="#6b7a73">
+    <text x="98" y="384">0 Mínimo</text>
+    <text x="206" y="384">5 Leve</text>
+    <text x="314" y="384">10 Moderado</text>
+    <text x="454" y="384">15+ Severo</text>
+  </g>
+  <text x="98" y="418" font-family="Segoe UI, sans-serif" font-size="13" fill="#51625b">Cálculo em função pura auditável no módulo backend/app/rules/</text>
+
+  <!-- GAD-7 -->
+  <rect x="656" y="206" width="560" height="236" rx="16" fill="#ffffff" stroke="#e2ddd1" />
+  <text x="690" y="246" font-family="Consolas, monospace" font-size="12.5" letter-spacing="1.4" fill="#4f6059">INSTRUMENTO GAD-7 (7 ITENS)</text>
+  <text x="690" y="316" font-family="Georgia, serif" font-size="64" font-weight="700" fill="#142923">11</text>
+  <text x="768" y="312" font-family="Segoe UI, sans-serif" font-size="22" fill="#708078">/ 21 pts</text>
+  <rect x="988" y="276" width="190" height="34" rx="17" fill="#edf4f1" stroke="#9ec2b5" />
+  <text x="1083" y="298" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#184e42">Faixa: Moderada</text>
+
+  <rect x="690" y="352" width="488" height="12" rx="6" fill="#ece8dd" />
+  <rect x="690" y="352" width="256" height="12" rx="6" fill="#184e42" />
+  <g font-family="Consolas, monospace" font-size="11" fill="#6b7a73">
+    <text x="690" y="384">0 Mínimo</text>
+    <text x="810" y="384">5 Leve</text>
+    <text x="936" y="384">10 Moderado</text>
+    <text x="1084" y="384">15+ Grave</text>
+  </g>
+  <text x="690" y="418" font-family="Segoe UI, sans-serif" font-size="13" fill="#51625b">Decisão de nível combinando PHQ-9, GAD-7 e item 9 de segurança</text>
+
+  <!-- Bottom Guidance Panel -->
+  <rect x="64" y="472" width="1152" height="264" rx="16" fill="#122620" />
+  <text x="102" y="518" font-family="Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#e4a35d">ORIENTAÇÃO E TRANSPARÊNCIA DA REGRA</text>
+  <text x="102" y="556" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#f6f1e6">Nível de atenção: Moderado — acompanhamento recomendado</text>
+  <text x="102" y="592" font-family="Segoe UI, sans-serif" font-size="15" fill="#cdd8d2">O escore do GAD-7 atingiu a faixa moderada (10–14). Recomendamos conversar com um profissional</text>
+  <text x="102" y="616" font-family="Segoe UI, sans-serif" font-size="15" fill="#cdd8d2">na UBS de referência ou no serviço de acolhimento estudantil, além dos guias oficiais abaixo.</text>
+
+  <!-- Pills -->
+  <g font-family="Consolas, monospace" font-size="12.5">
+    <rect x="102" y="652" width="286" height="44" rx="10" fill="#1b352d" stroke="#2f5246" />
+    <text x="122" y="679" fill="#f6f1e6">POST /api/avaliacoes · 201</text>
+
+    <rect x="408" y="652" width="332" height="44" rx="10" fill="#1b352d" stroke="#2f5246" />
+    <text x="428" y="679" fill="#e4a35d">Isolamento por usuário · TS-01..05</text>
+
+    <rect x="760" y="652" width="416" height="44" rx="10" fill="#1b352d" stroke="#2f5246" />
+    <text x="780" y="679" fill="#c7d4ce">Catálogo versionado · catalog/materiais.yaml</text>
+  </g>
+</svg>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Eduardo · Engenharia de Software</title>
+  <meta
+    name="description"
+    content="Portfólio de Carlos Eduardo Pereira Alexandre — estudante de Engenharia de Software na UnB com foco em desenvolvimento backend, arquitetura em camadas e qualidade de software."
+  />
+  <meta name="theme-color" content="#122620" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23122620'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='28' font-weight='700' fill='%23f6f1e6'%3Ece%3Ctspan fill='%23e4a35d'%3E.%3C/tspan%3E%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#projetos">Ir para projetos</a>
+
+  <header class="site-header" id="topo">
+    <div class="wrap header-inner">
+      <a class="brand-mark" href="#inicio" id="brand-mark" aria-label="Início">
+        ce<span class="brand-accent">.</span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Navegação principal"></nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <canvas class="blueprint-grid" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-intro" id="hero-intro"></div>
+        <aside class="hero-portrait" id="hero-portrait" aria-label="Retrato"></aside>
+      </div>
+    </section>
+
+    <section class="work-band" id="projetos" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <div class="section-head section-head--dark" id="projects-head"></div>
+        <div class="projects-list" id="projects-list"></div>
+      </div>
+    </section>
+
+    <section class="about-band" id="sobre" aria-labelledby="about-heading">
+      <div class="wrap" id="about-content"></div>
+    </section>
+  </main>
+
+  <footer class="contact-band" id="contato" aria-labelledby="contact-heading">
+    <div class="wrap" id="contact-content"></div>
+  </footer>
+
+  <!-- Integrated Lightbox Modal -->
+  <dialog class="lightbox" id="lightbox" aria-modal="true" aria-labelledby="lightbox-caption">
+    <div class="lightbox-shell">
+      <div class="lightbox-topbar">
+        <div class="lightbox-meta">
+          <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+          <span class="lightbox-sep" aria-hidden="true">·</span>
+          <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+        <button
+          type="button"
+          class="lightbox-close"
+          id="lightbox-close"
+          aria-label="Fechar ampliação (Esc)"
+        >
+          <span aria-hidden="true">×</span>
+        </button>
+      </div>
+
+      <div class="lightbox-stage" id="lightbox-stage">
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--prev"
+          id="lightbox-prev"
+          aria-label="Imagem anterior"
+        >
+          <span aria-hidden="true">←</span>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img class="lightbox-image" id="lightbox-image" src="" alt="" />
+        </figure>
+
+        <button
+          type="button"
+          class="lightbox-nav lightbox-nav--next"
+          id="lightbox-next"
+          aria-label="Próxima imagem"
+        >
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+
+      <p class="lightbox-hint" aria-hidden="true">Use as setas ← → para navegar ou Esc para fechar</p>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="wrap noscript-banner">
+      Ative o JavaScript para carregar o conteúdo dinâmico do portfólio.
+    </div>
+  </noscript>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

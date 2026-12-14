@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="Sintoniza — Tela ilustrativa de check-in diário e recomendações">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbfaf6" />
+      <stop offset="100%" stop-color="#f2efe6" />
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#122620" flood-opacity="0.07" />
+    </filter>
+  </defs>
+
+  <rect width="1280" height="800" fill="url(#canvasBg)" />
+
+  <!-- Top App Bar -->
+  <rect width="1280" height="72" fill="#ffffff" />
+  <line x1="0" y1="72" x2="1280" y2="72" stroke="#e4e0d5" stroke-width="1" />
+
+  <!-- Brand -->
+  <circle cx="56" cy="36" r="14" fill="#184e42" />
+  <path d="M 49 37 Q 56 28 63 37 Q 56 44 49 37 Z" fill="#e8f3ee" />
+  <text x="82" y="42" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#142923">Sintoniza</text>
+
+  <!-- Nav items -->
+  <g font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#4f6059">
+    <text x="270" y="41" fill="#184e42">Check-in de hoje</text>
+    <rect x="270" y="68" width="110" height="3" rx="1.5" fill="#184e42" />
+    <text x="425" y="41">Avaliação quinzenal</text>
+    <text x="600" y="41">Histórico</text>
+  </g>
+
+  <!-- Immediate Help Button (R11) -->
+  <rect x="978" y="17" width="246" height="38" rx="19" fill="#b8422b" />
+  <circle cx="1003" cy="36" r="6" fill="#fff4ef" />
+  <text x="1020" y="41" font-family="Segoe UI, sans-serif" font-size="13.5" font-weight="700" fill="#ffffff">Preciso de ajuda agora</text>
+
+  <!-- Left Column: Daily Check-in Card -->
+  <g filter="url(#cardShadow)">
+    <rect x="56" y="108" width="668" height="636" rx="16" fill="#ffffff" stroke="#e5e1d7" />
+  </g>
+
+  <text x="92" y="152" font-family="Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#184e42">CHECK-IN DIÁRIO · R05</text>
+  <text x="92" y="190" font-family="Georgia, serif" font-size="30" font-weight="700" fill="#142923">Como você está hoje?</text>
+  <text x="92" y="218" font-family="Segoe UI, sans-serif" font-size="14.5" fill="#5b6b64">Cinco perguntas rápidas para organizar o dia e sugerir materiais oficiais.</text>
+
+  <!-- Question blocks -->
+  <g font-family="Segoe UI, sans-serif">
+    <!-- Q1 -->
+    <text x="92" y="264" font-size="14" font-weight="600" fill="#1f312b">1. Qualidade do sono na última noite</text>
+    <rect x="92" y="278" width="108" height="36" rx="8" fill="#f5f3ec" stroke="#ded9cc" />
+    <text x="146" y="301" text-anchor="middle" font-size="13" fill="#4f6059">Muito ruim</text>
+    <rect x="210" y="278" width="108" height="36" rx="8" fill="#184e42" />
+    <text x="264" y="301" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Irregular</text>
+    <rect x="328" y="278" width="108" height="36" rx="8" fill="#f5f3ec" stroke="#ded9cc" />
+    <text x="382" y="301" text-anchor="middle" font-size="13" fill="#4f6059">Regular</text>
+    <rect x="446" y="278" width="108" height="36" rx="8" fill="#f5f3ec" stroke="#ded9cc" />
+    <text x="500" y="301" text-anchor="middle" font-size="13" fill="#4f6059">Boa</text>
+
+    <!-- Q2 -->
+    <text x="92" y="352" font-size="14" font-weight="600" fill="#1f312b">2. Nível de energia para a rotina acadêmica</text>
+    <rect x="92" y="366" width="596" height="10" rx="5" fill="#eae6db" />
+    <rect x="92" y="366" width="320" height="10" rx="5" fill="#236b5b" />
+    <circle cx="412" cy="371" r="10" fill="#ffffff" stroke="#184e42" stroke-width="3" />
+
+    <!-- Q3 -->
+    <text x="92" y="422" font-size="14" font-weight="600" fill="#1f312b">3. Sobrecarga ou tensão percebida hoje</text>
+    <rect x="92" y="436" width="136" height="36" rx="8" fill="#f5f3ec" stroke="#ded9cc" />
+    <text x="160" y="459" text-anchor="middle" font-size="13" fill="#4f6059">Baixa</text>
+    <rect x="238" y="436" width="136" height="36" rx="8" fill="#f5f3ec" stroke="#ded9cc" />
+    <text x="306" y="459" text-anchor="middle" font-size="13" fill="#4f6059">Moderada</text>
+    <rect x="384" y="436" width="136" height="36" rx="8" fill="#184e42" />
+    <text x="452" y="459" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Alta</text>
+
+    <!-- Q5 (Required) -->
+    <rect x="92" y="502" width="596" height="120" rx="12" fill="#f7f5ee" stroke="#dfd9ca" />
+    <text x="114" y="532" font-size="14" font-weight="700" fill="#142923">5. Pergunta obrigatória de segurança (p5)</text>
+    <text x="114" y="554" font-size="13" fill="#52625b">Você está passando por um momento de crise ou risco imediato agora?</text>
+    <rect x="114" y="572" width="120" height="34" rx="8" fill="#184e42" />
+    <text x="174" y="594" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Não</text>
+    <rect x="246" y="572" width="248" height="34" rx="8" fill="#fff5f2" stroke="#d99a8c" />
+    <text x="370" y="594" text-anchor="middle" font-size="13" font-weight="600" fill="#a63924">Sim — abrir ajuda imediata</text>
+
+    <!-- Submit CTA -->
+    <rect x="92" y="656" width="248" height="48" rx="24" fill="#142923" />
+    <text x="216" y="685" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">Registrar check-in do dia</text>
+    <text x="364" y="685" font-family="Consolas, monospace" font-size="12.5" fill="#63736c">POST /api/checkins → 201</text>
+  </g>
+
+  <!-- Right Column: Curated Recommendations (R06 / R-S2) -->
+  <g filter="url(#cardShadow)">
+    <rect x="756" y="108" width="468" height="636" rx="16" fill="#122620" />
+  </g>
+
+  <text x="792" y="152" font-family="Consolas, monospace" font-size="12" letter-spacing="1.6" fill="#e4a35d">REGRAS EXPLÍCITAS · R06 / R-S2</text>
+  <text x="792" y="188" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#f6f1e6">Conteúdos sugeridos</text>
+  <text x="792" y="214" font-family="Segoe UI, sans-serif" font-size="13.5" fill="#b7c6bf">Até 3 materiais de fontes oficiais com o motivo explícito.</text>
+
+  <!-- Material Card 1 -->
+  <rect x="792" y="244" width="396" height="142" rx="12" fill="#1b352d" stroke="#2d4d42" />
+  <rect x="812" y="264" width="76" height="22" rx="11" fill="#e4a35d" fill-opacity="0.18" />
+  <text x="850" y="279" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e4a35d">SONO</text>
+  <text x="812" y="312" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f6f1e6">Higiene do sono e rotina</text>
+  <text x="812" y="336" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#c7d3cd">Motivo: você marcou sono irregular no check-in.</text>
+  <text x="812" y="366" font-family="Consolas, monospace" font-size="11.5" fill="#92b5a8">Fonte: Ministério da Saúde / BVS ↗</text>
+
+  <!-- Material Card 2 -->
+  <rect x="792" y="406" width="396" height="142" rx="12" fill="#1b352d" stroke="#2d4d42" />
+  <rect x="812" y="426" width="112" height="22" rx="11" fill="#e4a35d" fill-opacity="0.18" />
+  <text x="868" y="441" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#e4a35d">SOBRECARGA</text>
+  <text x="812" y="474" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#f6f1e6">Pausas e manejo do estresse</text>
+  <text x="812" y="498" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#c7d3cd">Motivo: tensão acadêmica marcada como alta.</text>
+  <text x="812" y="528" font-family="Consolas, monospace" font-size="11.5" fill="#92b5a8">Fonte: OPAS / OMS — Guia Prático ↗</text>
+
+  <!-- Public Service Notice -->
+  <rect x="792" y="574" width="396" height="134" rx="12" fill="#162e27" stroke="#395c50" stroke-dasharray="4 4" />
+  <text x="812" y="606" font-family="Consolas, monospace" font-size="11.5" letter-spacing="1.2" fill="#e4a35d">REDE PÚBLICA DE APOIO</text>
+  <text x="812" y="636" font-family="Segoe UI, sans-serif" font-size="14" font-weight="600" fill="#f6f1e6">UBS · CAPS · CVV (188) · SAMU (192)</text>
+  <text x="812" y="662" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#b7c6bf">Ferramenta de apoio educativo — não substitui</text>
+  <text x="812" y="681" font-family="Segoe UI, sans-serif" font-size="12.5" fill="#b7c6bf">avaliação clínica ou atendimento de urgência.</text>
+</svg>

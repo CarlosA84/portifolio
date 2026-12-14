@@ -1,0 +1,125 @@
+{
+  "meta": {
+    "title": "Carlos Eduardo · Engenharia de Software",
+    "description": "Portfólio de Carlos Eduardo Pereira Alexandre — estudante de Engenharia de Software na UnB com foco em desenvolvimento backend, arquitetura em camadas e qualidade de software.",
+    "lang": "pt-BR"
+  },
+  "brand": {
+    "monogram": "ce",
+    "accentChar": ".",
+    "fullName": "Carlos Eduardo Pereira Alexandre"
+  },
+  "navigation": [
+    { "label": "Projetos", "href": "#projetos" },
+    { "label": "Sobre", "href": "#sobre" },
+    { "label": "Contato", "href": "#contato", "arrow": true }
+  ],
+  "hero": {
+    "eyebrow": "Engenharia de Software · Backend",
+    "nameLines": ["Carlos", "Eduardo"],
+    "accentPeriod": true,
+    "summary": "Estudante de Engenharia de Software na UnB construindo APIs confiáveis, regras de negócio bem testadas e sistemas web com foco em clareza e segurança.",
+    "primaryCta": {
+      "label": "Explorar projetos",
+      "href": "#projetos"
+    },
+    "secondaryCta": {
+      "label": "GitHub",
+      "href": "https://github.com/CarlosA84"
+    },
+    "portrait": {
+      "src": "media/portrait-placeholder.svg",
+      "alt": "Retrato editorial de Carlos Eduardo (substitua por sua foto em media/)",
+      "caption": "UNB · BRASÍLIA — DF"
+    }
+  },
+  "projectsSection": {
+    "index": "01",
+    "eyebrow": "Projetos",
+    "heading": "Projetos selecionados",
+    "subtitle": "Sistemas desenvolvidos com rigor de arquitetura, testes automatizados e foco no problema real."
+  },
+  "projects": [
+    {
+      "id": "sintoniza",
+      "number": "01",
+      "title": "Sintoniza",
+      "year": "2026",
+      "context": "UnB · Métodos de Desenvolvimento de Software",
+      "summary": "Aplicação web de apoio à saúde mental para universitários, com check-in diário, avaliação quinzenal (PHQ-9 e GAD-7), encaminhamento por regras explícitas e tela de ajuda imediata.",
+      "contributionLabel": "Minha contribuição",
+      "contribution": "Atuei como desenvolvedor backend em um monólito modular em camadas (FastAPI, PostgreSQL, SQLAlchemy e Alembic). Implementei o modelo de dados e os endpoints de check-in diário e histórico, o módulo de regras puras de pontuação do PHQ-9 e GAD-7, a seleção de materiais oficiais por tag com suíte de testes unitários (TU-06), a exclusão definitiva de conta e dados do usuário autenticado e os testes de segurança de rotas (TS-01) garantindo isolamento por usuário.",
+      "layout": "desktop",
+      "stageTone": "linen",
+      "slides": [
+        {
+          "src": "media/sintoniza-checkin.svg",
+          "title": "Check-in diário e recomendações",
+          "alt": "Interface ilustrativa do check-in diário do Sintoniza com 5 perguntas e sugestões de materiais oficiais"
+        },
+        {
+          "src": "media/sintoniza-avaliacao.svg",
+          "title": "Avaliação quinzenal PHQ-9 e GAD-7",
+          "alt": "Painel ilustrativo dos resultados PHQ-9 e GAD-7 com faixas, nível de atenção e encaminhamento"
+        },
+        {
+          "src": "media/sintoniza-arquitetura.svg",
+          "title": "Arquitetura backend em camadas",
+          "alt": "Diagrama da arquitetura em camadas do backend do Sintoniza em FastAPI, regras puras e PostgreSQL"
+        }
+      ],
+      "links": [
+        {
+          "label": "Repositório",
+          "href": "https://github.com/FGA0138-MDS-Ajax/2026.2-T03-Lamport"
+        },
+        {
+          "label": "Documentação do projeto",
+          "href": "https://fga0138-mds-ajax.github.io/2026.2-T03-Lamport/"
+        }
+      ]
+    }
+  ],
+  "about": {
+    "index": "02",
+    "eyebrow": "Sobre",
+    "heading": "Sobre mim",
+    "paragraphs": [
+      "Sou estudante de Engenharia de Software na Universidade de Brasília (UnB), com foco em desenvolvimento backend e arquitetura de sistemas. Gosto de transformar requisitos complexos em APIs claras, regras de domínio bem isoladas e código fácil de evoluir em equipe.",
+      "Nos projetos acadêmicos e práticos, tenho aprofundado minha experiência em Python com FastAPI, modelagem relacional com PostgreSQL e Alembic, autenticação segura e testes automatizados de regras e controle de acesso — sempre buscando unir boa engenharia com impacto real para quem usa o sistema."
+    ],
+    "facts": [
+      { "label": "Formação", "value": "Engenharia de Software · UnB" },
+      { "label": "Foco principal", "value": "Backend, APIs REST & Qualidade" },
+      { "label": "Base", "value": "Brasília, DF · Brasil" }
+    ]
+  },
+  "contact": {
+    "index": "03",
+    "eyebrow": "Contato",
+    "heading": "Vamos conversar?",
+    "note": "Aberto a oportunidades de estágio, projetos colaborativos e conversas sobre engenharia de software.",
+    "email": "carlosallexandre1984@gmail.com",
+    "routes": [
+      {
+        "label": "(61) 99281-8280",
+        "href": "tel:+5561992818280",
+        "icon": "phone",
+        "external": false
+      },
+      {
+        "label": "LinkedIn",
+        "href": "https://www.linkedin.com/in/carlos-eduardo-alexandre-32226a239/",
+        "icon": "linkedin",
+        "external": true
+      },
+      {
+        "label": "GitHub",
+        "href": "https://github.com/CarlosA84",
+        "icon": "github",
+        "external": true
+      }
+    ],
+    "copyright": "Carlos Eduardo Pereira Alexandre"
+  }
+}

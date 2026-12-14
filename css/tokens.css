@@ -1,0 +1,50 @@
+:root {
+  color-scheme: light;
+
+  /* Core Palette — Floresta & Latão */
+  --paper: #f5f2eb;
+  --paper-soft: #ebe5d8;
+  --paper-deep: #dfd6c3;
+  --ink: #16211c;
+  --ink-muted: #4a5851;
+  --ink-subtle: #66756d;
+
+  --forest: #122620;
+  --forest-elevated: #1a332b;
+  --forest-hover: #214036;
+  --forest-line: #2d4a40;
+
+  --brass: #b85d19;
+  --brass-dark: #944811;
+  --brass-soft: #e4a35d;
+
+  --cream: #f6f1e6;
+  --cream-muted: #c9d4ce;
+  --sage-line: #d3cdc0;
+  --stage-linen: #e7e3d7;
+  --stage-sage: #dce2db;
+
+  /* Typography */
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", Consolas, "Courier New", monospace;
+
+  /* Layout & Spacing */
+  --wrap-max: 1180px;
+  --wrap-pad: clamp(20px, 4.5vw, 56px);
+
+  /* Radii — varied intentionally by element role */
+  --radius-band: clamp(26px, 4vw, 56px);
+  --radius-stage: 18px;
+  --radius-window: 10px;
+  --radius-portrait: 20px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-window: 0 18px 40px rgba(9, 20, 16, 0.22), 0 2px 8px rgba(9, 20, 16, 0.12);
+  --shadow-window-hover: 0 24px 52px rgba(9, 20, 16, 0.3), 0 4px 12px rgba(9, 20, 16, 0.16);
+  --shadow-portrait: 0 20px 44px rgba(18, 38, 32, 0.16);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
